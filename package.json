@@ -24,7 +24,7 @@
   },
   "contributors": [],
   "scripts": {
-    "build": "webpack --config webpack.config.cjs",
+    "build": "node init && webpack --config webpack.config.cjs",
     "types": "npx tsc"
   },
   "devDependencies": {
@@ -46,6 +46,8 @@
     "webpack-cli": "^5.1.4"
   },
   "dependencies": {
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-icons": "^5.2.1"
